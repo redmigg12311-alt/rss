@@ -214,7 +214,7 @@ form.addEventListener("submit", (e) => {
     return;
   }
   const body = buildMessage();
-  window.open(`https://wa.me/917874775520?text=${body}`, "_blank");
+  window.open(`https://wa.me/919913681116?text=${body}`, "_blank");
   status.textContent = "Opening WhatsApp with your enquiry pre-filled…";
   status.classList.add("show");
 });
